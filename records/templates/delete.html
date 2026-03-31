@@ -1,0 +1,7 @@
+<h1>Confirm Deletion</h1>
+<p>Are you sure you want to delete the record for "{{ object }}"?</p>
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Yes, delete</button>
+    <a href="{% url 'detail-view' pk=object.pk %}">Cancel</a>
+</form>
